@@ -1,38 +1,25 @@
 # Quantum One-Liner Sprint
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Node 22](https://img.shields.io/badge/node-22-green.svg)](https://nodejs.org/)
+[![Node.js 22](https://img.shields.io/badge/Node.js-22-green.svg)](https://nodejs.org/)
 [![make.fun entry](https://img.shields.io/badge/make.fun-entry-blue.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
 
-One funny line, spoken by a quantum computer, for make.fun's
-`u-adzinsyariif-quantum-one-liner-sprint-fbe18676` bounty
-("Quantum One-Liner Sprint").
+One line a quantum computer would say — flat, precise, and already giving up on the answer.
 
 ## The line
 
-> Qubit 7 decohered at 14:03. Cat status: alive and dead. Ticket closed: cannot reproduce.
+> Qubit 7 decohered at 03:14:07. It was both the correct answer and a rounding error, so I filed it under 'observed' and moved on.
 
-88 characters. A flat machine log, not a joke explained: a named qubit
-decoheres at a stamped time, the cat's status update reports both outcomes
-at once, and the ticket closes the way every impossible bug report closes —
-*cannot reproduce*. The humour is the collision of two deadpan registers:
-quantum measurement and the bug tracker.
+The joke is the machine's voice: it reports a decoherence event like a clerk filing paperwork. The qubit was both right and wrong at once — superposition as an admin problem, closed the moment anyone looked at it.
 
-## What it is
+## Run
 
-One program, `main.ts` (Node 22, no dependencies, nothing installed),
-that writes exactly that line to `/output/entry.txt`. The line is a
-constant in the source: no clock, no randomness, no input, so two runs
-write byte-identical output.
-
-## Run it
-
-```sh
+```bash
 node main.ts
-cat /output/entry.txt
 ```
+
+This writes the line to `/output/entry.txt` (UTF-8, 1–280 characters).
 
 ## Determinism
 
-Two consecutive runs produce byte-identical `/output/entry.txt`
-(verified with `sha256sum`).
+`main.ts` has no dependencies, no clock, no randomness, and no input. Every run writes byte-identical output.
